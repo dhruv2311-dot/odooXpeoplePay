@@ -6,8 +6,10 @@
     "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "node db/migrate.mjs",
     "db:migrate:prod": "ENV_FILE=.env.prod node db/migrate.mjs",
@@ -48,8 +50,10 @@
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "drizzle-kit": "^0.31.10",
+    "eslint": "^10.12.0",
+    "eslint-config-next": "^16.4.0",
     "tailwindcss": "latest",
-    "typescript": "latest"
+    "typescript": "latest",
+    "vitest": "^5.0.3"
   }
 }
-

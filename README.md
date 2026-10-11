@@ -50,8 +50,24 @@ The application is frontend-complete for the current scope. Backend authorizatio
 
 - Node.js and npm
 - TypeScript compiler
+- ESLint with the Next.js Core Web Vitals rules
+- Vitest unit tests for attendance, leave, permissions, payroll, and salary calculations
 - Next.js production build
 - Playwright-compatible browser testing when a local browser runtime is available
+
+### Quality checks
+
+Run the same checks used by GitHub Actions before opening a pull request:
+
+```bash
+npm ci
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
+
+The CI workflow runs these checks for pushes to `main`, pull requests, and manual dispatches.
 
 ## Requirements
 

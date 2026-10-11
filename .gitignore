@@ -6,3 +6,6 @@ out
 npm-debug.log*
 *.tsbuildinfo
 package-lock.json
+.freebuff
+.vscode
+.cursor

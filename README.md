@@ -57,7 +57,7 @@ The application is frontend-complete for the current scope. Backend authorizatio
 
 ### Quality checks
 
-Run the same checks used by GitHub Actions before opening a pull request:
+Run the same checks used by GitHub Actions and Jenkins before opening a pull request:
 
 ```bash
 npm ci
@@ -67,7 +67,7 @@ npm test
 npm run build
 ```
 
-The CI workflow runs these checks for pushes to `main`, pull requests, and manual dispatches.
+The GitHub Actions workflow runs these checks for pushes to `main`, pull requests, and manual dispatches. The root `Jenkinsfile` runs the same checks; configure its Jenkins agent with Node.js 22 or newer and npm.
 
 ## Requirements
 
